@@ -3,7 +3,7 @@
 
 package:
   name: r-themis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8d779bc69dc4821a64e9ece3356940d8297c63e9438b777a181b749007aedf4c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
